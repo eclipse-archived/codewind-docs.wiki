@@ -1,0 +1,10 @@
+**This page is a work in progress.**
+
+# List of links
+Codewind content contains many links. For example, on Codewind.dev, Codewind Markdown files link to other Codewind Markdown files. Also, the VS Code Codewind extension UI links to docs pages on Codewind.dev. If you delete or update a Codewind file, check this page and remove or edit links as necessary.
+
+* See this file for pages that VS Code links out to:
+https://github.com/eclipse/codewind-vscode/blob/master/dev/src/constants/Constants.ts#L21
+
+# Files with similar content
+Codewind content also contains files with similar content. If content is updated in one location, such as Codewind.dev, make sure to update any similar content in other locations, such as Kabanero.io.
