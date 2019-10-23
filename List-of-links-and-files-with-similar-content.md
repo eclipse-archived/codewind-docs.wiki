@@ -11,6 +11,10 @@ Codewind content contains many links. For example, the VS Code Codewind extensio
 * See this file for pages that VS Code links out to:
 https://github.com/eclipse/codewind-vscode/blob/master/dev/src/constants/Constants.ts#L21
 
+## Eclipse UI
+* See this file for pages that Eclipse links out to:
+https://github.com/eclipse/codewind-eclipse/blob/master/dev/org.eclipse.codewind.ui/src/org/eclipse/codewind/ui/internal/UIConstants.java#L20
+
 # Files with similar content
 Codewind content also contains files with similar content. If content is updated in one location, such as Codewind.dev, make sure to update any similar content in other locations, such as Kabanero.io.
 * Eclipse
