@@ -6,8 +6,21 @@ Codewind content contains many links. For example, on Codewind.dev, Codewind Mar
 ## Codewind.dev website
 
 ## Codewind GitHub repositories
-* `codewind
-- 
+#### `codewind`
+#### `codewind-appsody-extension`
+#### `codewind-chai-openapi-response-validator`
+#### `codewind-che-plugin`
+#### `codewind-docs`
+#### `codewind-eclipse`
+#### `codewind-filewatchers`
+#### `codewind-installer`
+#### `codewind-java-profiler`
+#### `codewind-node-profiler`
+#### `codewind-odo-extension`
+#### `codewind-openapi-eclipse`
+#### `codewind-openapi-vscode`
+#### `codewind-vscode`
+#### `codewind-wiki`
 
 ## VS Code UI
 * See this file for pages that VS Code links out to:
