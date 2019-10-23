@@ -3,6 +3,13 @@
 # List of links
 Codewind content contains many links. For example, on Codewind.dev, Codewind Markdown files link to other Codewind Markdown files. Also, the VS Code Codewind extension UI links to docs pages on Codewind.dev. If you delete or update a Codewind file, check this page and remove or edit links as necessary.
 
+## Codewind.dev website
+
+## Codewind GitHub repositories
+* `codewind
+- 
+
+## VS Code UI
 * See this file for pages that VS Code links out to:
 https://github.com/eclipse/codewind-vscode/blob/master/dev/src/constants/Constants.ts#L21
 
