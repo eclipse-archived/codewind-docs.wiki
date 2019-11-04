@@ -3,6 +3,8 @@
 # List of links
 Codewind content contains many links. For example, the VS Code Codewind extension UI links to docs pages on Codewind.dev. If you delete or update a Codewind file, check this page and remove or edit links as necessary.
 
+## Blogs
+
 ## Codewind.dev website
 
 ## Codewind GitHub repositories
