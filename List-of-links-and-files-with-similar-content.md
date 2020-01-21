@@ -29,3 +29,6 @@ Codewind content also contains files with similar content. If content is updated
   * https://www.eclipse.org/codewind/mdt-vsc-getting-started.html
   * https://www.eclipse.org/codewind/mdt-vsc-overview.html
   * https://www.eclipse.org/codewind/mdt-vsc-installinfo.html
+
+# File changes made during restructuring 21/01/2020
+importing-existing-projects.md replaces mdt-vsc-importedprojects.md and mdteclipseimportedprojects.md
