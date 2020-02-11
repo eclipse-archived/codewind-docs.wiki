@@ -11,7 +11,7 @@ Codewind content contains many links. For example, the VS Code Codewind extensio
 
 ## VS Code UI
 * See this file for pages that VS Code links out to:
-https://github.com/eclipse/codewind-vscode/blob/master/dev/src/constants/CWDocs.ts#L20 
+https://github.com/eclipse/codewind-vscode/blob/master/dev/src/constants/CWDocs.ts#L25
 
 ## Eclipse UI
 * See this file for pages that Eclipse links out to:
