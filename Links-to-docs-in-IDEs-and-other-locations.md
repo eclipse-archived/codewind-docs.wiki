@@ -7,8 +7,8 @@ https://github.com/eclipse/codewind-eclipse/blob/master/dev/org.eclipse.codewind
 
 ## IntelliJ
 * See this file for pages that Eclipse links out to:
-* * https://github.com/eclipse/codewind-intellij/blob/master/dev/src/main/java/org/eclipse/codewind/intellij/ui/constants/UIConstants.java
-* * https://github.com/eclipse/codewind-intellij/blob/8fc2a02b69574833a51ff79eda1840a7ae69c203/dev/src/main/resources/META-INF/plugin.xml#L24
+* https://github.com/eclipse/codewind-intellij/blob/master/dev/src/main/java/org/eclipse/codewind/intellij/ui/constants/UIConstants.java
+* https://github.com/eclipse/codewind-intellij/blob/8fc2a02b69574833a51ff79eda1840a7ae69c203/dev/src/main/resources/META-INF/plugin.xml#L24
 ## VS Code UI
 * See this file for pages that VS Code links out to:
 https://github.com/eclipse/codewind-vscode/blob/master/dev/src/constants/CWDocs.ts#L25
