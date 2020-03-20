@@ -3,9 +3,9 @@ Keep Codewind documentation consistent with grammar and formatting.
 
 ## Accessibility
 ## Acronymns
-## Adding notes
+## Notes
 ## Arrows
-## Adding titles and headings
+## Titles and headings
 ## Text formatting
    ### Bold
    ### Code phrase format
@@ -16,5 +16,7 @@ Keep Codewind documentation consistent with grammar and formatting.
 ## Pronouns
 ## Punctuation
 ## Spelling
+## Style
+## Verb tenses
 
 
