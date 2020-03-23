@@ -1,1 +1,5 @@
-Welcome to the `codewind-docs` wiki!
+Welcome to the `codewind-docs` wiki! If you want to contribute to the Codewind documentation, you've come to the right place. The following pages share information about Codewind documentation practices:
+
+- **Images guidelines**: Learn how to add images with Markdown and the correct location in which to save them.
+- **Links to docs in IDEs and other locations**: Find out which IDEs link to which documents that appear on Codewind.dev.
+- **Writing style guidelines**: Learn about grammar and style to help keep the Codewind documentation looking consistent.
