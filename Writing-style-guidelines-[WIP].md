@@ -2,7 +2,7 @@ Keep Codewind documentation consistent with correct grammar and proper formattin
 
 # Accessibility
 - To test content for accessibility, use the [Dynamic Assessment Plugin (DAP) tool](https://www.ibm.com/able/dynamic-assessment-plug-in.html) in Google Chrome.
-- Add alt text to screenshots for readers who use screen readers.
+- Add alt text to screenshots for readers who use screen readers. For information on formatting images, see [Images guidelines](https://github.com/eclipse/codewind-docs/wiki/Images-guidelines).
 - Avoid sight-related words when writing instructions.
   - Avoid directional words when referring to the UI, such as "Click the button below."
   - Avoid mentioning colors, such as "Click the blue button."
@@ -54,13 +54,27 @@ Keep Codewind documentation consistent with correct grammar and proper formattin
   - Example 1: "To commit your changes in GitHub, enter `git commit -s -m "note on changes"`."
   - Example 2: "To commit your changes in GitHub, enter the `git commit -s -m "note on changes"` command."
 
+# Images
+- Don't break a sentence with a big screenshot. Use shorter sentences to precede a screenshot instead of a longer sentence that spans multiple screenshots.
+- For information on formatting images, see [Images guidelines](https://github.com/eclipse/codewind-docs/wiki/Images-guidelines).
+
+## Linking
+- Use linked text instead of a URL.
+- When linking a file, use its title as the hyperlink.
+- Examples:
+  - ✅"For more information, see [Installing Codewind for Eclipse](https://www.eclipse.org/codewind/mdt-eclipse-installinfo.html)."
+  - 🚫"For more information, see https://www.eclipse.org/codewind/mdt-eclipse-installinfo.html."
+
+## Lists
+- Use unordered, bulleted lists for items of equal importance and for items that do not need to be performed in a specific order.
+  - Unordered lists are probably good for listing projects or team member names.
+  - List the items in alphabetical order.
+  - Make unordered lists parallel if possible. For example, make all items in the list complete sentences or make all items a noun + a prepositional phrase.
+- Use numbered, ordered lists for items that require a specific order, such as instructions. 
+
 ## Other body formatting
 - Avoid using italics for emphasis because of the similarity of italics with surrounding "normal" text.
 
-# Images
-
-## Linking
-## Lists
 ## Mood
 ## Parenthesis
 ## Pronouns
