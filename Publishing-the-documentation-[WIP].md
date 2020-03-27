@@ -36,4 +36,27 @@ To update the Codewind website, push the content to the [repo](https://git.eclip
 
 # Pushing to the live site
 1. Use `cd ../` to get out of the `Codewind-docs` directory.
-2. 
+2. If you have not already done so, create a folder called `codewindweb` in the GitHub parent folder on your computer. If you already have a `codewindweb` folder, skip to step 3.
+   - **Note:** To prevent confusion with the GitHub `codewind` repo (https://github.com/eclipse/codewind) folder on your computer and the website `codewind` repo (git://git.eclipse.org/gitroot/www.eclipse.org/codewind.git), create this new folder called `codewindweb` in a folder other than the one in which the GitHub `codewind` repo  (https://github.com/eclipse/codewind) is located.
+   - A. Use `cd codewindweb` to go into the `codewindweb` folder.
+   - B. To ensure that you have the latest content from the `master` branch, don't clone your fork. Instead, enter `git clone ssh://<your_username>@git.eclipse.org:29418/www.eclipse.org/codewind`.
+   - C. After cloning the live website repo, you are still in the `codewindweb` folder. Move into the `codewindweb/codewind` folder before running more Git commands.
+3. If you already have a `codewindweb` folder, enter `cd codewindweb/codewind` and `git pull` to update with the latest files.
+4. Use the `open .` command to open Finder.
+5. Enter `command` + `a` to highlight all files in `codewindweb/codewind` and remove them. Delete all the files except for the hidden folders since those contain `git config`.
+6. Replace the contents of the cloned `codewind` folder with the files from the `codewind-docs/docs/_site` directory.
+   - A. Go to `codewind-docs/docs/_site` and enter `command` + `a` and `command` + `c` to highlight all files and copy them.
+   - B. Paste all copied items into the `codewindweb/codewind` cloned folder.
+7. Commit and push in.
+   - A. To view the files that you edited locally, enter `git status`.
+     - You might see fewer files than the total amount that the team edited over the course of the release. This is normal. Files that are new or have had their names changed appear as "Untracked files," but other files don't appear under this section.
+   - B. To add the file(s) to be committed, enter `git add -A` from the `codewindweb/codewind` folder.
+     - Now if you enter `git status`, you should see the total list of all files edited over the course of the release.
+   - C. To commit the files, enter `git commit -s -m "<information about changes>"`.
+   - D. To push, enter `git push`.
+
+# Verify your update on the Codewind.dev website.
+1. Wait up to 30 minutes for the changes to go live.
+   - **Note:** There might be multiple servers that are distributed and not all updated at once, so you might not see the updated change even if others can, or you might see the updated page on your phone but not on your laptop. In this case, just keep waiting until the updates appear.
+2. Go to the website and check to make sure that the doc changes are present, that images aren't broken, and that the layout looks good, etc.
+3. Check that your commit is listed on this page: https://git.eclipse.org/c/www.eclipse.org/codewind.git/
