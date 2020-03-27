@@ -4,4 +4,5 @@ Welcome to the `codewind-docs` wiki! If you want to contribute to the Codewind d
 - **Getting started with GitHub and Codewind**: If you're new to GitHub or Eclipse projects, start here to get set up and begin contributing.
 - **Images guidelines**: Learn how to add images with Markdown and the correct location in which to save them.
 - **Links to docs in IDEs and other locations**: Find out which IDEs link to which documents that appear on Codewind.dev.
+- **Publishing the documentation**: Learn how to publish the documentation so that it appears on the [Codewind.dev](https://www.eclipse.org/codewind/) website.
 - **Writing style guidelines**: Learn about grammar and style to help keep the Codewind documentation looking consistent.
