@@ -7,9 +7,6 @@ Keep Codewind documentation consistent with correct grammar and proper formattin
   - Avoid directional words when referring to the UI, such as "Click the button below."
   - Avoid mentioning colors, such as "Click the blue button."
 
-## Notes
-## Arrows
-
 # Heading and titles
 - Use sentence case. Capitalize only the first word and proper nouns in titles and headings.
 - Begin titles and headings with a gerund, such as "Installing" or "Creating."
