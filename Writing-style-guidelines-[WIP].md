@@ -7,7 +7,6 @@ Keep Codewind documentation consistent with correct grammar and proper formattin
   - Avoid directional words when referring to the UI, such as "Click the button below."
   - Avoid mentioning colors, such as "Click the blue button."
 
-## Acronymns
 ## Notes
 ## Arrows
 
@@ -22,6 +21,13 @@ Keep Codewind documentation consistent with correct grammar and proper formattin
   - Try to avoid `####` and any smaller heading.
 
 # Body text formatting
+
+## Acronyms
+- The first time you use an acronym in a document, write out what the acronym stands for followed by the acronym in parenthesis.
+  - Example: "Software as a service (SaaS)"
+- If the acronym is commonly used, and your audience is already familiar with it, you don't need to write out what it stands for.
+  - Example: "HTML"
+- Remember that some acronyms could have more than one meaning, so you might want to clarify even if they're commonly used.
 
 ## Adding notes
 - Follow this format when creating a note: `**Note:**`
@@ -76,11 +82,83 @@ Keep Codewind documentation consistent with correct grammar and proper formattin
 - Avoid using italics for emphasis because of the similarity of italics with surrounding "normal" text.
 
 ## Mood
+- Be positive.
+  - Don't focus on limitations.
+  - Simply state the facts.
+- When writing instructions, use imperative mood. This mood gives a command.
+  - Examples: 
+    - ✅"Open the browser of your choice."
+    - 🚫"You can open the browser of your choice."
+    - ✅"Change the background color with the **Background** button."
+    - 🚫"You can change the background color with the **Background** button."
+- Explain the purpose of an action before stating the action itself.
+  - Examples:
+    - ✅"To install the software, first open the software marketplace page."
+    - 🚫"First open the software marketplace page to install the software."
+- Refrain from adding "please" before imperative sentences in instructional documentation.
+
 ## Parenthesis
+- Other than [acronyms](#acronyms), avoid parenthesis. Parenthesis indicate content is less important, inviting readers to gloss over it. When considering parenthesis, ask yourself if you should include the parenthetical content in the first place.
+
 ## Pronouns
-## Punctuation
+- Avoid first person pronouns (I/me/we/us) in instructional documentation.
+  - If the written content doesn't have a listed author, it's unclear to the reader who the pronoun refers to. Is it Codewind developers? The author of the page? Someone else?
+  - However, first person pronouns work well for blogs, which include an author's name.
+- Use the second person "you" to address the user instead of using third person and referring to users as "the users" or "the developers."
+  - If you can avoid a pronoun altogether and use an imperative instead, that's even better.
+
+## Special characters:
+- Avoid subscripts and superscripts unless you need to include mathematical equations in your text.
+- The `/` character can be a bit ambiguous. Use "or" or "and" instead.
+  - ✅"Choose local or remote Codewind."
+  - 🚫"Choose local/remote Codewind."
+
+# Punctuation
+## Colons
+- Use a colon to introduce a code block, graphic, or list.
+- A colon should generally end a complete sentence.
+- Examples:
+  - ✅"The following chart shows the release dates for the year:"
+  - 🚫"Release date chart:"
+
+## Commas
+- Use the Oxford comma. When you have three or more items in a series, add a comma after the last item and before the conjunction.
+  - ✅"Appsody, Codewind, and Open Liberty are open source projects."
+  - 🚫"Appsody, Codewind and Open Liberty are open source projects."
+- Use commas to surround nonessential phrases and clauses.
+- Use a comma and a conjunction between two independent clauses.
+  - Example (This sentence needs a comma.): "He drafts the document, and she adds her review."
+  - Example (This sentence does not need a comma.): "He drafts the first document and reviews the second."
+
+## Periods
+- Include periods at the end of complete sentences.
+- Periods aren't necessary for phrases or for some titles and UI elements. You might notice sentences without periods if you review messages that appear in the UI.
+  - Examples:
+    - High or growing memory usage that indicates a potential memory leak
+    - Modifying the load test
+    - Projects stuck in stopped or starting state
+- If a list is made of complete sentences, add the periods. If the list is phrases, they don't need periods.
+
+## Quotation marks
+- Codewind documentation generally shouldn't need quotation marks because you can use **bold** and `code phrase format` instead.
+- However, if you do need quotation marks, remember to use the American formatting.
+  - Start with "double quotation marks" and then use 'single quotation marks' if you need a quotation within a quotation.
+
+## Other punctuation
+- Keep question marks and exclamation points to the more conversational style of blogs.
+
 ## Spelling
+- Use American spellings.
+  - Examples of words that differ according to country: analyze, color, containerized, customized, optimizing, visualize
+- Note the capitalization, spacing, and spelling of the following names:
+  - GitHub
+  - MicroProfile
+  - VS Code
+
 ## Style
+
 ## Verb tenses
-
-
+- Write in the present tense as much as possible.
+  - Examples:
+    - "Click **Start** to begin the game."
+    - "This class teaches the basics of coding."
