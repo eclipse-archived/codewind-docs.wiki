@@ -1,5 +1,6 @@
 Welcome to the `codewind-docs` wiki! If you want to contribute to the Codewind documentation, you've come to the right place. The following pages share information about Codewind documentation practices:
 
+- **Blogging in Codewind**: Add blog posts to the Codewind.dev website.
 - **Checking for broken links**: Learn how to run the script, read error messages, and fix broken links.
 - **Getting started with GitHub and Codewind**: If you're new to GitHub or Eclipse projects, start here to get set up and begin contributing.
 - **Images guidelines**: Learn how to add images with Markdown and the correct location in which to save them.
