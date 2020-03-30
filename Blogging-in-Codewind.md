@@ -10,7 +10,7 @@ Put the blog images into the `images/blog` folder
 # What format are blogs written in?
 Markdown is used. Look at the existing blog posts if you need some help with formatting. Also, there are good formatting guides via https://github.com/eclipse/codewind-docs/wiki.
 
-# Post layout by example
+# Learn to post by example
 ## Header data
 ```
 ---
@@ -39,8 +39,19 @@ tags: [Microservices, Containers, Nodejs, Java, Cloud]
 ## After the header data
 Start using markdown to write your post. You are allowed to use HTML.
 
-Notes:
-* Images and captions are centre aligned
+### Center aligned captions and images
+The blog's CSS automatically centre aligns all images by default. To make the caption center aligned, use the text-align `{: style="text-align: center;"}` right under the image caption
+```
+![image of code in VS Code](images/blog/technicalautopsy_2.png){:width="800px"}
+*code extract*
+{: style="text-align: center;"}
+```
+### Center align embedded YouTube videos
+YouTube gives you an embedded HTML snippet when sharing the video. Surround that with a `<div style="text-align: center;"></div>` to center align the video
+```
+<div style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube.com/embed/mjADP2_4FBg" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+```
+
 * Embedded YouTube videos are centre aligned
 * Large images have their widths specified
 * External links target blank, to ensure a new tab or window opens. Pages within the codewind.dev website can open in the same page
