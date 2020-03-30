@@ -36,5 +36,14 @@ tags: [Microservices, Containers, Nodejs, Java, Cloud]
 * duration is the time it takes to read the entry
 * tags is an array of tags. Tags are currently not used in our blog framework, but will be in the future
 
+### After the header data
+Start using markdown to write your post. You are allowed to use HTML.
+
+Notes:
+* Images and captions are centre aligned
+* Embedded YouTube videos are centre aligned
+* Large images have their widths specified
+* External links target blank, to ensure a new tab or window opens. Pages within the codewind.dev website can open in the same page
+
 ## How often are blog posts published?
 Blog posts will be published once a release.
