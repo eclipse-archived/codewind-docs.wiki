@@ -1,17 +1,17 @@
-## Where are all the blog posts?
+# Where are all the blog posts?
 * The blog posts are in the `_blog` folder in the codewind-docs repository. 
 * The posts use the format YYYY-MM-DD-<post name>.md. The date is used for ordering the posts.
 * **Use the eGA date for your post date**
 * For your post name, this name will show up as the URL. Use something descriptive. The post date is not used to form the URL (only the post name), so ensure you don't name your post name the same as an existing blog post. That is, 2019-08-21-codewind-is-awesome.md will conflict with 2020-04-01-codewind-is-awesome.md
 
-## Where do I put blog images?
+# Where do I put blog images?
 Put the blog images into the `images/blog` folder
 
-## What format are blogs written in?
+# What format are blogs written in?
 Markdown is used. Look at the existing blog posts if you need some help with formatting. Also, there are good formatting guides via https://github.com/eclipse/codewind-docs/wiki.
 
-## Post layout by example
-### Header data
+# Post layout by example
+## Header data
 ```
 ---
 layout: post
@@ -36,7 +36,7 @@ tags: [Microservices, Containers, Nodejs, Java, Cloud]
 * duration is the time it takes to read the entry
 * tags is an array of tags. Tags are currently not used in our blog framework, but will be in the future
 
-### After the header data
+## After the header data
 Start using markdown to write your post. You are allowed to use HTML.
 
 Notes:
@@ -45,5 +45,5 @@ Notes:
 * Large images have their widths specified
 * External links target blank, to ensure a new tab or window opens. Pages within the codewind.dev website can open in the same page
 
-## How often are blog posts published?
+# How often are blog posts published?
 Blog posts will be published once a release.
