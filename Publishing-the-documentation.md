@@ -61,7 +61,7 @@ To update the Codewind website, push the content to the [repo](https://git.eclip
 2. Go to the website and check to make sure that the doc changes are present, that images aren't broken, and that the layout looks good, etc.
 3. Check that your commit is listed on this page: https://git.eclipse.org/c/www.eclipse.org/codewind.git/
 
-# Helpful hints and optional steps
+# Optional steps
 ## Adding changes into a release branch that was created too early
 Release branches are protected and cannot be deleted. Ideally, we should create a release branch only after all changes for the release are merged to the `master` branch. However, even if changes go into `master` after the creation of the release branch, we can still keep the release branch and the master branch in sync:
 1. From your command line, create a new branch based on the release branch with the `git checkout -b <name of branch> upstream/<release_branch>` command.
