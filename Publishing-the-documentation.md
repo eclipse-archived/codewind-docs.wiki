@@ -60,3 +60,21 @@ To update the Codewind website, push the content to the [repo](https://git.eclip
    - **Note:** There might be multiple servers that are distributed and not all updated at once, so you might not see the updated change even if others can, or you might see the updated page on your phone but not on your laptop. In this case, just keep waiting until the updates appear.
 2. Go to the website and check to make sure that the doc changes are present, that images aren't broken, and that the layout looks good, etc.
 3. Check that your commit is listed on this page: https://git.eclipse.org/c/www.eclipse.org/codewind.git/
+
+# Helpful hints and optional steps
+## Adding changes into a release branch that was created too early
+Release branches are protected and cannot be deleted. Ideally, we should create a release branch only after all changes for the release are merged to the `master` branch. However, even if changes go into `master` after the creation of the release branch, we can still keep the release branch and the master branch in sync:
+1. From your command line, create a new branch based on the release branch with the `git checkout -b <name of branch> upstream/<release_branch>` command.
+2. From this new branch, enter `open .` and delete all of the `docs` directory content.
+3. Now, create a temporary directory in a new location. The location should be at the same level or higher than the `codewind-docs` directory. Create the directory with the `mkdir <name of directory>` command.
+4. Use the `cd <name of directory>` command to enter the temporary directory.
+5. From the temporary directory, enter `git clone git@github.com:eclipse/codewind-docs.git` to get the `master` content.
+6. Copy the `master` content files over to the empty directory, the one that you created in step 1 with the `git checkout` command.
+7. Enter `git status`. All of the changes made to `master` since the release branch was created appear in red.
+8. Enter `git add -A` to prepare to pull in all of the changes. When you run `git status` now, the previously red files are all green. You should have no red files.
+9. Create a pull request. In the GitHub web UI, make sure that the following values are set:
+   - **base repository:** eclipse/codewind-docs
+   - **base:** release branch
+   - **head repository:** <your_fork_name>/codewind-docs
+   - **compare:** <branch_where_your_changes_reside>
+- **Note:** You cannot download the compressed file of the `master` branch content and then copy and paste it into the empty directory. If you try to copy and paste, GitHub counts all the pasted files as part of the change even though some have no change between the release branch and `master`.
