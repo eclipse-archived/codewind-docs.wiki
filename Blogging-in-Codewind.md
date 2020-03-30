@@ -52,9 +52,21 @@ YouTube gives you an embedded HTML snippet when sharing the video. Surround that
 <div style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube.com/embed/mjADP2_4FBg" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 ```
 
-* Embedded YouTube videos are centre aligned
-* Large images have their widths specified
-* External links target blank, to ensure a new tab or window opens. Pages within the codewind.dev website can open in the same page
+### Large images have their widths specified
+Add the `{:width="800px"}` to specify a width
+```
+![image of code in VS Code](images/blog/technicalautopsy_2.png){:width="800px"}
+*code extract*
+{: style="text-align: center;"}
+```
+
+### External links target blank
+To ensure a new tab or window opens use `{:target="_blank"}`. Pages within the codewind.dev website can open in the same page
+
+`Contribute to the project: [Visit GitHub](https://github.com/eclipse/codewind){:target="_blank"}`
+
+### Code snippets
+Use the ``` to add large code snippets, you can add a language after like ```xml to get better syntax highlighting. If you are putting the code snippet into a list, the indent will be wrong, so you can optionally use HTML to inject a correctly colour formatted snippet
 
 # How often are blog posts published?
 Blog posts will be published once a release.
