@@ -1,0 +1,2 @@
+- ✅**image registry**: Various terms, such as container registry, were used to refer to the image registries. However, because the UI uses "image registry", use the term "image registry" in the documentation.
+- 🚫**namespace**: Although this term is interchangeable with "project," when referring to it in the context of OpenShift, use "project."
