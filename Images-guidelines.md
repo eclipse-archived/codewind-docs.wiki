@@ -24,6 +24,10 @@ Add images to Codewind documentation.
   - `2\. Step 2`
   - `3\. Step 3` etc.
 - If text is wrapping too tightly around images, add `<br>` at the end of the image formatting to indicate a line break. The line break keeps images on their own line so that text won't wrap next to them.
+- If the image has a white background, consider using a border around the image. You can use the imageborder class. For example:
+  - When only the image border is used: `![](images/runningapp.png){: .imageborder}`
+  - When more than one property is set for the image: `![image of the dependency microservice](images/blog/sneakpeakremotedevelopment.jpeg){:width="700px" .imageborder}`
+  
 
 # How can I make sure my images are good quality?
 - Remember to crop out personal or confidential info, such as names or a bookmarks bar on a web browser, in your images.
