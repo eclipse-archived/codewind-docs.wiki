@@ -6,4 +6,5 @@ Welcome to the `codewind-docs` wiki! If you want to contribute to the Codewind d
 - **Images guidelines**: Learn how to add images with Markdown and the correct location in which to save them.
 - **Links to docs in IDEs and other locations**: Find out which IDEs link to which documents that appear on Codewind.dev.
 - **Publishing the documentation**: Learn how to publish the documentation so that it appears on the [Codewind.dev](https://www.eclipse.org/codewind/) website.
+- **Terminology**: Use terms correctly and consistently throughout the documentation.
 - **Writing style guidelines**: Learn about grammar and style to help keep the Codewind documentation looking consistent.
