@@ -152,10 +152,48 @@ Keep Codewind documentation consistent with correct grammar and proper formattin
   - MicroProfile
   - VS Code
 
-## Style
+## Voice
+- Use the active voice as much as possible.
+- If you need to hide the actor of a sentence, such as to avoid sounding like you're blaming the user for a problem, you can use the passive voice. However, in many cases, you can probably find a way to use the active voice and still avoid blaming the user.
+  - Passive: "If a previous version was installed, the program might not load."
+  - Active: "Ensure that you install the latest version to load the program."
+  - Passive voice is grammatically correct, but use your judgement when deciding on when to use it.
 
 ## Verb tenses
 - Write in the present tense as much as possible.
   - Examples:
     - "Click **Start** to begin the game."
     - "This class teaches the basics of coding."
+- Avoid saying anything about potential future functionality and features. The team might be planning to add a certain feature in the next release, but there's always a chance something prevents it from happening. It's safest simply not to say anything about the future.
+
+## Writing style
+- Be concise, but not at the expense of clarity.
+  - Sometimes words like "that" are useful for clarity even if they can be omitted.
+- You might also use more words for a more a more friendly, personable tone.
+- Use shorter words and phrases when possible.
+  - ✅"Delete unused files for more space."
+  - 🚫"Delete unused files for additional space."
+  - ✅"The latest version can run the software."
+  - 🚫"The latest version is able to run the software."
+- Keep sentences short. Aim for fewer than 32 words.
+- Watch out for adverbs, such as "simply" and "just." Most adverbs are unnecessary.
+  - ✅"Enter your credentials in the text field."
+  - 🚫"Simply enter your credentials in the text field."
+  - ✅"To start a new game, click your avatar."
+  - 🚫"To start a new game, just click your avatar."
+- Avoid saying "best practice" or "for best results" to highlight a recommended course of action. Instead explain why one option is preferable to another.
+  - ✅"For the fastest installation, enter..."
+  - 🚫"Best practice: Enter..."
+- Ending sentences with a preposition is OK.
+- When indicating a possibility, use "might" instead of "may."
+  - ✅"If X happens, Y might begin."
+  - 🚫"If X happens, Y may begin."
+  - "May" is more indicative of permission.
+  - Example: "May I use this content in my presentation?"
+- When using the word "this," ensure a more specific noun follows it.
+  - ✅"This command opens the file."
+  - 🚫"This opens the file."
+- Click or select?
+  - "Click" is good for UI elements that are used on the computer.
+  - Avoid "click on."
+  - "Select" is good for UI elements that are used on mobile apps on a smart phone or tablet.
