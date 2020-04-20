@@ -1,4 +1,6 @@
+- ✅**build and run**: Use this term instead of "deploying applications," such as to the cloud.
 - ✅**Codewind view**: This term refers to the Codewind extension in the VS Code explorer view.
+- ✅**deploy**: This term refers only to deploying Codewind onto the cloud as part of the setup for using Codewind remotely. 🚫Do not use for deploying applications. See **build and run**.
 - ✅**hosted**: Say "using Codewind as a hosted application on your cloud" when Codewind runs in Eclipse Che on the cloud and all development is done in your cloud environment.
 - ✅**image registry**: Various terms, such as container registry, were used to refer to the image registries. However, because the UI uses "image registry", use the term "image registry" in the documentation.
 - ✅**local**: Say "using Codewind locally" when you use Codewind solely on your desktop to develop code and build and run your applications.
