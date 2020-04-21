@@ -21,8 +21,8 @@ To update the Codewind website, push the content to the [repo](https://git.eclip
 4. Create a branch for the release, such as 0.4.0.
    - It's best to create a branch shortly before you are ready to publish.
    - From the command line, go to your `codewind-docs` `master` branch and enter `git fetch` and then `git pull` to make sure you're up to date.
-   - Enter `git checkout -b <release>`. (Example: `git checkout -b 0.11.0`)
-   - Then, enter `git push upstream <release>`. (Example: `git push upstream 0.11.0`)
+   - Enter `git checkout -b <release>`. (Example: `git checkout -b 0.4.0`)
+   - Then, enter `git push upstream <release>`. (Example: `git push upstream 0.4.0`)
 5. Build the `codewind-docs` repo for local testing.
    - A. To ensure that you have the latest content from the `master` branch, don't clone your fork. Instead, enter `git fetch upstream`. Then, create a new branch based on `master` with `git checkout -b <branchname> upstream/<release branch>`.
      - Example: `git checkout -b publish040 upstream/0.4.0`
