@@ -12,3 +12,10 @@ https://github.com/eclipse/codewind-eclipse/blob/master/dev/org.eclipse.codewind
 ## VS Code UI
 * See this file for pages that VS Code links out to:
 https://github.com/eclipse/codewind-vscode/blob/master/dev/src/constants/CWDocs.ts#L25
+
+## Files that other websites link to:
+- vsc-getting-started.html
+- eclipse-getting-started.html
+- vsc-commands-project.html
+- remotedeploy-projects-vscode.html
+- che-setupregistries.html
