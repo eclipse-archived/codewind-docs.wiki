@@ -68,5 +68,10 @@ To ensure a new tab or window opens use `{:target="_blank"}`. Pages within the c
 ### Code snippets
 Use the ``` to add large code snippets, you can add a language after like ```xml to get better syntax highlighting. If you are putting the code snippet into a list, the indent will be wrong, so you can optionally use HTML to inject a correctly colour formatted snippet
 
+# Blog review process
+- Technical review: Ensure your blog is technically accurate.
+- Grammar review: Ensure your blog follows good grammar and style.
+- Advocacy review: Ensure your blog aligns with content strategy.
+
 # How often are blog posts published?
 Blog posts will be published once a release.
