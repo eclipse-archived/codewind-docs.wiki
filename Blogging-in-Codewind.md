@@ -21,7 +21,7 @@ author_picture: images/blog/author_icon_andy_watson.jpeg
 author_url: 
 author: Andy Watson
 blog_description: "Eclipse Codewind is an open source project that makes it easier for developers to create cloud-native applications within their favorite IDE. Codewind initially supports Visual Studio Code, Eclipse..."
-permalink: introduction-to-eclipse-codewind-build-high-quality-cloud-native-applications-faster
+permalink: introduction-to-eclipse-codewind-build-high-quality-cloud-native-applications-faster.html
 duration: 2 minutes
 tags: [Microservices, Containers, Nodejs, Java, Cloud]
 ---
@@ -32,7 +32,7 @@ tags: [Microservices, Containers, Nodejs, Java, Cloud]
 * author_picture is the avatar that shows up on the blog preview page `blog.html`
 * author_url is currently not used, but it can be used to reference a website the author would like to have when they click on the user's name. (e.g. LinkedIn, Twitter, etc.)
 * blog_description is a description of the post. This description shows up on the blog preview page `blog.html`, so it should be brief
-* permalink should match your file name
+* permalink should match your file name. For all blogs and guides, add `.html` at the end. The links break if we do not have `.html`.
 * duration is the time it takes to read the entry
 * tags is an array of tags. Tags are currently not used in our blog framework, but will be in the future
 
