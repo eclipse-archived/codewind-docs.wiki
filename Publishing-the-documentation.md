@@ -20,7 +20,7 @@ To update the Codewind website, push the content to the [repo](https://git.eclip
    - To exit out of `git log`, enter `^q`.
 4. Create a branch for the release, such as 0.4.0.
    - It's best to create a branch shortly before you are ready to publish.
-   - To create a new branch with the GitHub web UI, from the *Branch* combo box, start from `master`, and then type in a new branch name.
+   - To create a new branch with the GitHub web UI, from the **Branch** combo box, start from `master`, and then type in a new branch name.
    - Alternatively, from the command line, complete the following steps:
      - Go to your `codewind-docs` `master` branch and enter `git fetch` and then `git pull` to make sure you're up to date.
      - Enter `git checkout -b <release>`. (Example: `git checkout -b 0.4.0`)
