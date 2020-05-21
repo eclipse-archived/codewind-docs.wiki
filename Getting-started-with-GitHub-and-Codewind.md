@@ -91,6 +91,11 @@ To integrate the changes from the pull request, they need to be merged to the `m
 1. Request approval from a Codewind committer.
 2. After receiving approval, the committer can rebase and merge.
 
+# Working on more than one branch
+- You might need to work on more than one branch. For example, you might start Issue 1, create a branch for its changes, and then start working on a separate branch with separate changes for Issue 2.
+- If you are on `Issue1_branch` for your Issue 1 changes, you must go back to the `master` branch before you create your `Issue2_branch` for Issue 2 changes. If you stay on the `Issue1_branch`, you will create your `Issue2_branch` off of the branch for Issue 1, and all of your changes for Issue 1 will be included with the `Issue2_branch`.
+- Remember to create all of your new branches off of a freshly updated `master` branch.
+
 # Cleaning up your GitHub branches
 After your branch is merged to the `master` branch, you no longer need the branch.
 1. Delete the branch in the GitHub web browser.
