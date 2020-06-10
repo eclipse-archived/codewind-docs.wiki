@@ -38,6 +38,15 @@ To update the Codewind website, push the content to the [repo](https://git.eclip
      - In case the port is still in use, and you can't access the server, restart your computer.
      - If you restart your computer and still cannot access the server, you can edit the `serve.sh` file and change all 3 port numbers to any free port, such as `4322`.
    - **Note:** If you run the `./serve.sh` command and receive `ERROR /favicon.ico' not found.`, disregard this error. It is a false positive and discussed in issue (2301)[https://github.com/eclipse/codewind/issues/2301#issuecomment-591004464].
+As is, for the redirect to work on the published site, the publish will be required to be made with `build.sh` over `serve.sh`. 
+7. Build the files that are ready for publishing.
+   - A. Run `./prepareForPublish` to build the files into the `codewind-docs/docs/_site` directory.
+     - `./serve.sh` is meant for local development and hard codes the host name and port number to deploy to.
+     - `./serve.sh`, therefore, builds the HTML redirects to point to local and not relative links.
+     - Either `./build.sh` or `prepareForPublish.sh` builds the redirects correctly, but `./prepareForPublish` isolates the stage within `build.sh` to create the site HTML so that the link checker is not run again.
+   - B. Confirm that redirects were created correctly by going to `codewind-docs/docs/_site/gettingstarted.html` and checking the created redirect links.
+     - **Correct redirect example:** `<a href="/codewind/learn.html">Click here if you are not redirected.</a>`.
+     - **Incorrect redirect example:** `<a href="http://0.0.0.0:4321/codewind/learn.html">Click here if you are not redirected.</a>`.
 
 # Pushing to the live site
 1. Use `cd ../` to get out of the `Codewind-docs` directory.
