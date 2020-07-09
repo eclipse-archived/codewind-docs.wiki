@@ -44,7 +44,7 @@ As is, for the redirect to work on the published site, the publish will be requi
      - `./serve.sh` is meant for local development and hard codes the host name and port number to deploy to.
      - `./serve.sh`, therefore, builds the HTML redirects to point to local and not relative links.
      - Either `./build.sh` or `prepareForPublish.sh` builds the redirects correctly, but `./prepareForPublish` isolates the stage within `build.sh` to create the site HTML so that the link checker is not run again.
-   - B. Confirm that redirects were created correctly by going to `codewind-docs/docs/_site/gettingstarted.html` and checking the created redirect links.
+   - B. Confirm that redirects were created correctly by going to `codewind-docs/docs/_site/gettingstarted.html`. View the file in an editor, and check the created redirect links.
      - **Correct redirect example:** `<a href="/codewind/learn.html">Click here if you are not redirected.</a>`.
      - **Incorrect redirect example:** `<a href="http://0.0.0.0:4321/codewind/learn.html">Click here if you are not redirected.</a>`.
 
